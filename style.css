@@ -1,0 +1,31 @@
+body {
+    background-color:  #121212;
+    color: #ffffff;
+    font-family: "Press Start 2P", monospace;
+    margin: 0;
+    padding: 20px;
+}
+
+.button {
+    appearance: none;
+    background: #121212;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-family: "VT323", monospace;
+    font-size: 1rem;
+    color: #ffffff;
+    cursor: pointer;
+    display: inline-flex;
+    user-select: none;
+    transition: opacity 0.2s ease;
+}
+
+.button:hover {
+    opacity: 0.75;
+}
+
+.button:focus-visible {
+  outline: 2px solid #000000;
+  outline-offset: 4px;
+}
