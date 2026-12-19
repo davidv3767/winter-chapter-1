@@ -8,7 +8,7 @@ let ingame_time = [];
 
 async function translateJSON() {
     try {
-        const response = await fetch('customization.json');
+        const response = await fetch('scenes.json');
         if (!response.ok) {
             throw new Error(`Error for JSON scene data! Status: ${response.status}`);
         } else {
@@ -24,8 +24,12 @@ function setScene(newState) {
     renderScene();
 }
 
-async function renderScene() {
+async function init() {
     await translateJSON();
+    renderScene();
+}
+
+async function renderScene() {
     const current_scene_data = scene_data[scene_state];
     if (!current_scene_data) {
         return;
@@ -39,11 +43,11 @@ async function renderScene() {
         button.className = "button";
         button.type = "button";
         button.textContent = choice.label;
-        button.addEventListener(function() {
+        button.addEventListener("click", function() {
             setScene(choice.nextState);
         });
         choicesElement.appendChild(button);
     });
 }
 
-renderScene();
+init();

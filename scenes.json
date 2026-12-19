@@ -13,21 +13,30 @@
         "title": "The End of the Semester",
         "text": "The bell rings to end the semester.",
         "theme": "school-theme",
-        "choices": "Continue",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "foreshadowing"
+        }],
         "time": ["December", "18th", "3:29", "PM"]
     },
     "foreshadowing": {
         "title": "The Start of Winter Break",
         "text": "As you look back at the school, you wonder what will happen this winter break.",
         "theme": "school-theme",
-        "choices": "Continue",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "start-of-break"
+        }],
         "time": ["December", "18th", "3:37", "PM"]
     },
     "start-of-break": {
         "title": "The Start of Winter Break",
         "text": "Right after that thought, your parents come and pick you up.",
         "theme": "road-theme",
-        "choices": "Continue",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
         "time": ["December", "18th", "3:39", "PM"]
     }
 }
