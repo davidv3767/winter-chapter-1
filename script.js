@@ -21,7 +21,7 @@ async function translateJSON() {
 
 function setScene(newState) {
     scene_state = newState;
-    // renderScene();
+    renderScene();
 }
 
 async function renderScene() {

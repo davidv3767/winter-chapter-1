@@ -7,19 +7,29 @@ body {
     text-align: center;
 }
 
+body.school-theme {
+  background-color: #1e293b;
+  color: #f8fafc;
+}
+
+body.home-theme {
+  background-color: #fef3c7;
+  color: #292524;
+}
+
 a {
     text-decoration: none;
 }
 
 .button {
     appearance: none;
-    background: #ffffff;
+    background: #2C4E72;
     border: none;
     padding: 10px 20px;
     border-radius: 4px;
     font-family: "VT323", monospace;
     font-size: 1rem;
-    color: #D2B48C;
+    color: #ffffff;
     cursor: pointer;
     display: inline-flex;
     user-select: none;
@@ -31,6 +41,6 @@ a {
 }
 
 .button:focus-visible {
-  outline: 2px solid #D2B48C;
+  outline: 2px solid #0F331A;
   outline-offset: 4px;
 }
