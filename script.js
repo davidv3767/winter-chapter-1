@@ -1,6 +1,49 @@
+const titleElement = document.getElementById("scene-title");
+const textElement = document.getElementById("scene-text");
+const choicesElement = document.getElementById("scene-choices");
+let scene_data = {}
 let scene_state = "menu";
-let ingame_time = ["December", "18th", "3:30", "PM"];
+let ingame_time = [];
 
-function introductionToChapter1 () {
-    
+
+async function translateJSON() {
+    try {
+        const response = await fetch('customization.json');
+        if (!response.ok) {
+            throw new Error(`Error for JSON scene data! Status: ${response.status}`);
+        } else {
+            scene_data = await response.json();
+        }
+    } catch (error) {
+        console.error('Failed to load JSON scene data', error);
+    }
 }
+
+function setScene(newState) {
+    scene_state = newState;
+    // renderScene();
+}
+
+async function renderScene() {
+    await translateJSON();
+    const current_scene_data = scene_data[scene_state];
+    if (!current_scene_data) {
+        return;
+    }
+    titleElement.textContent = current_scene_data["title"];
+    textElement.textContent = current_scene_data["text"];
+    document.body.className = current_scene_data["theme"];
+    choicesElement.innerHTML = "";
+    current_scene_data.choices.forEach(function(choice) {
+        const button = document.createElement("button");
+        button.className = "button";
+        button.type = "button";
+        button.textContent = choice.label;
+        button.addEventListener(function() {
+            setScene(choice.nextState);
+        });
+        choicesElement.appendChild(button);
+    });
+}
+
+renderScene();
