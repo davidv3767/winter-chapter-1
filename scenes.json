@@ -1,0 +1,19 @@
+{
+    "menu": {
+        "title": "Winter: Chapter 1",
+        "text": "Press Start to begin Winter: Chapter 1.",
+        "theme": "menu-theme"
+    },
+    "end-of-school": {
+        "title": "The End of the Semester",
+        "text": "The bell rings to end the semester."
+    },
+    "foreshadowing": {
+        "title": "The Start of Winter Break",
+        "text": "As you look back at the school, you wonder what will happen this winter break."
+    },
+    "start-of-break": {
+        "title": "The Start of Winter Break",
+        "text": "Right after that thought, your parents come and pick you up."
+    }
+}
