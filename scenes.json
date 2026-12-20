@@ -45,105 +45,284 @@
         "theme": "home-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "road-trip-1"
+            "nextState": "breakfast-vote"
         }],
         "time": ["Saturday", "December", "19th", "5:49", "AM"]
     },
-    "road-trip-1": {
+    "breakfast-vote": {
         "title": "On the Road",
-        "text": "Your family is ahead of schedule, so you all decide to take a vote for Chick-fil-A or McDonald's. You own the deciding vote. What do you choose?",
+        "text": "Your family is ahead of schedule, so you all decide to take a vote for Chick-fil-A or McDonald's for breakfast. You own the deciding vote. What do you choose?",
         "theme": "road-theme",
         "choices": [{
             "label": "Chick-fil-A",
-            "nextState": "road-trip-2a"
+            "nextState": "chick-fil-a-order"
         }, {
             "label": "McDonald's",
-            "nextState": "road-trip-2b"
+            "nextState": "mc-donalds-order"
         }],
         "time": ["Saturday", "December", "19th", "8:13", "AM"]
     },
-    "road-trip-2a": {
+    "chick-fil-a-order": {
         "title": "At Chick-fil-A",
         "text": "As you chose Chick-fil-A, your family goes to the nearest one. They ask for your order right before they get there.",
         "theme": "chick-fil-a-theme",
         "choices": [{
             "label": "Chick-n-Minis + Hash Browns",
-            "nextState": "road-trip-3a"
+            "nextState": "order-option-1"
         }, {
             "label": "Hash Browns x2",
-            "nextState": "road-trip-3b"
+            "nextState": "order-option-2"
         }, {
             "label": "Biscuit",
-            "nextState": "road-trip-3c"
+            "nextState": "order-option-3"
         }, {
             "label": "Coffee",
-            "nextState": "road-trip-3d"
+            "nextState": "order-option-4"
         }],
         "time": ["Saturday", "December", "19th", "8:25", "AM"]
     },
-    "road-trip-2b": {
+    "mc-donalds-order": {
         "title": "At McDonald's",
         "text": "As you chose McDonald's, your family goes to the nearest one. They ask for your order right before they get there.",
         "theme": "mc-donalds-theme",
         "choices": [{
             "label": "Coffee",
-            "nextState": "road-trip-3d"
+            "nextState": "order-option-4"
         }, {
             "label": "Biscuit",
-            "nextState": "road-trip-3c"
+            "nextState": "order-option-3"
         }, {
             "label": "Hash Browns",
-            "nextState": "road-trip-3b"
+            "nextState": "order-option-2"
         }, {
             "label": "Big Breakfast",
-            "nextState": "road-trip-3e"
+            "nextState": "order-option-5"
         }, {
             "label": "Hotcakes",
-            "nextState": "road-trip-3f"
+            "nextState": "order-option-6"
         }, {
             "label": "McMuffin",
-            "nextState": "road-trip-3g"
+            "nextState": "order-option-7"
         }],
         "time": ["Saturday", "December", "19th", "8:23", "AM"]
     },
-    "road-trip-3a": {
+    "order-option-1": {
         "title": "On the Road",
         "text": "You enjoy eating your Chick-n-Minis & hash browns.",
         "theme": "road-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "third-way-there"
         }],
         "time": ["Saturday", "December", "19th", "8:39", "AM"]
     },
-    "road-trip-3b": {
+    "order-option-2": {
         "title": "On the Road",
         "text": "You enjoy eating your hash browns.",
         "theme": "road-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "third-way-there"
         }],
         "time": ["Saturday", "December", "19th", "8:39", "AM"]
     },
-    "road-trip-3c": {
+    "order-option-3": {
         "title": "On the Road",
         "text": "You enjoy eating your biscuit.",
         "theme": "road-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "third-way-there"
         }],
         "time": ["Saturday", "December", "19th", "8:39", "AM"]
     },
-    "road-trip-3d": {
+    "order-option-4": {
         "title": "On the Road",
         "text": "You enjoy drinking your coffee.",
         "theme": "road-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "third-way-there"
         }],
         "time": ["Saturday", "December", "19th", "8:39", "AM"]
+    },
+    "order-option-5": {
+        "title": "On the Road",
+        "text": "Your parents find out that Big Breakfast isn't available. You have to choose another option.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Coffee",
+            "nextState": "order-option-4"
+        }, {
+            "label": "Biscuit",
+            "nextState": "order-option-3"
+        }, {
+            "label": "Hash Browns",
+            "nextState": "order-option-2"
+        }, {
+            "label": "Hotcakes",
+            "nextState": "order-option-6"
+        }, {
+            "label": "McMuffin",
+            "nextState": "order-option-7"
+        }],
+        "time": ["Saturday", "December", "19th", "8:35", "AM"]
+    },
+    "order-option-6": {
+        "title": "On the Road",
+        "text": "You enjoy eating your Hotcakes.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "third-way-there"
+        }],
+        "time": ["Saturday", "December", "19th", "8:39", "AM"]
+    },
+    "order-option-7": {
+        "title": "On the Road",
+        "text": "You enjoy eating your McMuffin.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "third-way-there"
+        }],
+        "time": ["Saturday", "December", "19th", "8:39", "AM"]
+    },
+    "third-way-there": {
+        "title": "On the Road",
+        "text": "After another stretch on the road, your dad announces to the family that the trip is officially a third of the way done.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "annoying-brother-problem"
+        }],
+        "time": ["Saturday", "December", "19th", "12:06", "PM"]
+    },
+    "annoying-brother-problem": {
+        "title": "On the Road",
+        "text": "Your little brother is annoying you (a lot). Earlier your parents noted that if anyone acts up, the whole family will skip on going the country's best hot choclate shop. What do you do?",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Ask Him to Politely Stop",
+            "nextState": "annoying-brother-response-1"
+        }, {
+            "label": "Ignore Him",
+            "nextState": "road-trip-7"
+        }, {
+            "label": "Tell on Him",
+            "nextState": "annoying-brother-response-3"
+        }, {
+            "label": "Yell at Him",
+            "nextState": "annoying-brother-response-5"
+        }],
+        "time": ["Saturday", "December", "19th", "1:43", "PM"]
+    },
+    "annoying-brother-response-1": {
+        "title": "On the Road",
+        "text": "Your little brother says, 'I don't care.' and continues annoying you.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Politely Explain Your Thoughts",
+            "nextState": "annoying-brother-response-2"
+        }, {
+            "label": "Ignore Him",
+            "nextState": "hot-chocolate-1"
+        }, {
+            "label": "Tell on Him",
+            "nextState": "annoying-brother-response-3"
+        }, {
+            "label": "Yell at Him",
+            "nextState": "annoying-brother-response-5"
+        }],
+        "time": ["Saturday", "December", "19th", "1:43", "PM"]
+    },
+    "annoying-brother-response-2": {
+        "title": "On the Road",
+        "text": "After politely explaining your thoughts, your brother listens and the issue is resolved.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "hot-chocolate-1"
+        }],
+        "time": ["Saturday", "December", "19th", "1:45", "PM"]
+    },
+    "annoying-brother-response-3": {
+        "title": "On the Road",
+        "text": "You notify your parents about your little brother's behavior. Your parents then explain to your little brother that being annyoing is rude. Your little brother understands and says, 'I'm sorry' to you.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Be Satisfied",
+            "nextState": "hot-chocolate-1"
+        }, {
+            "label": "Demand for More",
+            "nextState": "annoying-brother-response-4"
+        }],
+        "time": ["Saturday", "December", "19th", "1:44", "PM"]
+    },
+    "annoying-brother-response-4": {
+        "title": "On the Road",
+        "text": "Your parents decide due to your behavior in asking for a bigger punishment that there will be no hot chocolate.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "hot-chocolate-2"
+        }],
+        "time": ["Saturday", "December", "19th", "1:44", "PM"]
+    },
+    "annoying-brother-response-5": {
+        "title": "On the Road",
+        "text": "Your parents enquire about the cause of the argument you and your little brother started and decide that there will be no hot chocolate due to it.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "hot-chocolate-2"
+        }],
+        "time": ["Saturday", "December", "19th", "1:44", "PM"]
+    },
+    "hot-chocolate-1": {
+        "title": "On the Road",
+        "text": "Your family stops at the country's best hot chocolate shop and bought some. You really, really enjoy it.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Saturday", "December", "19th", "3:06", "PM"]
+    },
+    "hot-chocolate-2": {
+        "title": "On the Road",
+        "text": "The ride since has been awkward. Your parents have kept the same decision, and you must decide what to do.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Complain",
+            "nextState": "hot-chocolate-3"
+        }, {
+            "label": "Take Responsibility",
+            "nextState": "hot-chocolate-4"
+        }, {
+            "label": "Do Nothing",
+            "nextState": ""
+        }],
+        "time": ["Saturday", "December", "19th", "2:43", "PM"]
+    },
+    "hot-chocolate-3": {
+        "title": "On the Road",
+        "text": "Due to your complaining, your parents decide to further punish you by taking the rest of the family to the shop while you wait in the car. Everyone finishes and hops inside.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Saturday", "December", "19th", "3:12", "PM"]
+    },
+    "hot-chocolate-4": {
+        "title": "On the Road",
+        "text": "Your parents appreciate that you were mature and took responsibility for your actions, so they decide to take everyone.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "hot-chocolate-1"
+        }],
+        "time": ["Saturday", "December", "19th", "2:45", "PM"]
     }
 }
