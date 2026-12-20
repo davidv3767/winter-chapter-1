@@ -14,13 +14,28 @@ body {
 }
 
 body.school-theme {
-  background-color: #1e293b;
+  background-color: #3b0702;
   color: #f8fafc;
 }
 
+body.road-theme {
+  background-color: #292524;
+  color: #c7a726;
+}
+
 body.home-theme {
-  background-color: #fef3c7;
-  color: #292524;
+  background-color: #373b38;
+  color: #a9b0b8;
+}
+
+body.chick-fil-a-theme {
+  background-color: #e51636;
+  color: #ffffff;
+}
+
+body.mc-donalds-theme {
+  background-color: #db0007;
+  color: #ffbc0d;
 }
 
 a {

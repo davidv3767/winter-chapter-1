@@ -1,42 +1,149 @@
 {
     "menu": {
         "title": "Winter: Chapter 1",
-        "text": "Press Start to begin Winter: Chapter 1.",
+        "text": "Press 'Start' to begin Winter: Chapter 1, a winter-themed story game.",
         "theme": "menu-theme",
         "choices": [{
             "label": "Start",
             "nextState": "end-of-school"
         }],
-        "time": ["December", "18th", "3:00", "PM"]
+        "time": ["Friday", "December", "18th", "3:00", "PM"]
     },
     "end-of-school": {
         "title": "The End of the Semester",
-        "text": "The bell rings to end the semester.",
+        "text": "The bell rings to end the semester. Your teacher says, 'Have a good break!' as you & your classmates leave the school.",
         "theme": "school-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "foreshadowing"
         }],
-        "time": ["December", "18th", "3:29", "PM"]
+        "time": ["Friday", "December", "18th", "3:29", "PM"]
     },
     "foreshadowing": {
         "title": "The Start of Winter Break",
-        "text": "As you look back at the school, you wonder what will happen this winter break.",
+        "text": "As you look back at the school, you wonder what will happen this winter break. School doesn't start until next year, and who knows what'll happen between now and then.",
         "theme": "school-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "start-of-break"
         }],
-        "time": ["December", "18th", "3:37", "PM"]
+        "time": ["Friday", "December", "18th", "3:37", "PM"]
     },
     "start-of-break": {
         "title": "The Start of Winter Break",
-        "text": "Right after that thought, your parents come and pick you up.",
+        "text": "Right after that thought, your parents come and pick you up. You're ready to start this winter break!",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "first-day-at-home"
+        }],
+        "time": ["Friday", "December", "18th", "3:39", "PM"]
+    },
+    "first-day-at-home": {
+        "title": "Getting Ready for the Road",
+        "text": "Rise and shine at home! You're up really early as you have to travel for two days to get to the family Christmas reunion.",
+        "theme": "home-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "road-trip-1"
+        }],
+        "time": ["Saturday", "December", "19th", "5:49", "AM"]
+    },
+    "road-trip-1": {
+        "title": "On the Road",
+        "text": "Your family is ahead of schedule, so you all decide to take a vote for Chick-fil-A or McDonald's. You own the deciding vote. What do you choose?",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Chick-fil-A",
+            "nextState": "road-trip-2a"
+        }, {
+            "label": "McDonald's",
+            "nextState": "road-trip-2b"
+        }],
+        "time": ["Saturday", "December", "19th", "8:13", "AM"]
+    },
+    "road-trip-2a": {
+        "title": "At Chick-fil-A",
+        "text": "As you chose Chick-fil-A, your family goes to the nearest one. They ask for your order right before they get there.",
+        "theme": "chick-fil-a-theme",
+        "choices": [{
+            "label": "Chick-n-Minis + Hash Browns",
+            "nextState": "road-trip-3a"
+        }, {
+            "label": "Hash Browns x2",
+            "nextState": "road-trip-3b"
+        }, {
+            "label": "Biscuit",
+            "nextState": "road-trip-3c"
+        }, {
+            "label": "Coffee",
+            "nextState": "road-trip-3d"
+        }],
+        "time": ["Saturday", "December", "19th", "8:25", "AM"]
+    },
+    "road-trip-2b": {
+        "title": "At McDonald's",
+        "text": "As you chose McDonald's, your family goes to the nearest one. They ask for your order right before they get there.",
+        "theme": "mc-donalds-theme",
+        "choices": [{
+            "label": "Coffee",
+            "nextState": "road-trip-3d"
+        }, {
+            "label": "Biscuit",
+            "nextState": "road-trip-3c"
+        }, {
+            "label": "Hash Browns",
+            "nextState": "road-trip-3b"
+        }, {
+            "label": "Big Breakfast",
+            "nextState": "road-trip-3e"
+        }, {
+            "label": "Hotcakes",
+            "nextState": "road-trip-3f"
+        }, {
+            "label": "McMuffin",
+            "nextState": "road-trip-3g"
+        }],
+        "time": ["Saturday", "December", "19th", "8:23", "AM"]
+    },
+    "road-trip-3a": {
+        "title": "On the Road",
+        "text": "You enjoy eating your Chick-n-Minis & hash browns.",
         "theme": "road-theme",
         "choices": [{
             "label": "Continue",
             "nextState": ""
         }],
-        "time": ["December", "18th", "3:39", "PM"]
+        "time": ["Saturday", "December", "19th", "8:39", "AM"]
+    },
+    "road-trip-3b": {
+        "title": "On the Road",
+        "text": "You enjoy eating your hash browns.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Saturday", "December", "19th", "8:39", "AM"]
+    },
+    "road-trip-3c": {
+        "title": "On the Road",
+        "text": "You enjoy eating your biscuit.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Saturday", "December", "19th", "8:39", "AM"]
+    },
+    "road-trip-3d": {
+        "title": "On the Road",
+        "text": "You enjoy drinking your coffee.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Saturday", "December", "19th", "8:39", "AM"]
     }
 }
