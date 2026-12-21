@@ -282,10 +282,10 @@
     "hot-chocolate-1": {
         "title": "On the Road",
         "text": "Your family stops at the country's best hot chocolate shop and bought some. You really, really enjoy it.",
-        "theme": "road-theme",
+        "theme": "hot-chocolate-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "road-trip-stretch-vote"
         }],
         "time": ["Saturday", "December", "19th", "3:06", "PM"]
     },
@@ -301,17 +301,17 @@
             "nextState": "hot-chocolate-4"
         }, {
             "label": "Do Nothing",
-            "nextState": ""
+            "nextState": "road-trip-stretch-vote"
         }],
         "time": ["Saturday", "December", "19th", "2:43", "PM"]
     },
     "hot-chocolate-3": {
         "title": "On the Road",
         "text": "Due to your complaining, your parents decide to further punish you by taking the rest of the family to the shop while you wait in the car. Everyone finishes and hops inside.",
-        "theme": "road-theme",
+        "theme": "hot-chocolate-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "road-trip-stretch-vote"
         }],
         "time": ["Saturday", "December", "19th", "3:12", "PM"]
     },
@@ -324,5 +324,147 @@
             "nextState": "hot-chocolate-1"
         }],
         "time": ["Saturday", "December", "19th", "2:45", "PM"]
+    },
+    "road-trip-stretch-vote": {
+        "title": "On the Road",
+        "text": "A vote must be taken for whether to stop now, wake up early, and do 8 hours on Sunday or keep on going, sleep in late, and do 4 hours on Sunday.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Stop Now & Do 8 Hours on Sunday",
+            "nextState": "eight-hours-on-sunday-1"
+        }, {
+            "label": "Continue & Do 4 Hours on Sunday",
+            "nextState": "four-hours-on-sunday-1"
+        }],
+        "time": ["Saturday", "December", "19th", "7:54", "PM"]
+    },
+    "eight-hours-on-sunday-1": {
+        "title": "At the Hotel",
+        "text": "Your family takes the next hotel they find. You all decide to check out by 8:00 AM the next day in order to get there by 6:00 PM with ample time for stops.",
+        "theme": "hotel-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "eight-hours-on-sunday-2"
+        }],
+        "time": ["Saturday", "December", "19th", "8:07", "PM"]
+    },
+    "eight-hours-on-sunday-2": {
+        "title": "At the Hotel",
+        "text": "Good night! You go to bed.",
+        "theme": "hotel-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "eight-hours-on-sunday-3"
+        }],
+        "time": ["Saturday", "December", "19th", "8:16", "PM"]
+    },
+    "eight-hours-on-sunday-3": {
+        "title": "At the Hotel",
+        "text": "Rise and shine! This is your second full day of winter break, and your family still has to travel 8 hours!",
+        "theme": "hotel-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "route-change-arises"
+        }],
+        "time": ["Sunday", "December", "20th", "6:24", "AM"]
+    },
+    "four-hours-on-sunday-1": {
+        "title": "On the Road",
+        "text": "Your mom looks for a good hotel four hours away, while the ones who voted to sleep early fuss.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "four-hours-on-sunday-2"
+        }],
+        "time": ["Saturday", "December", "19th", "7:56", "PM"]
+    },
+    "four-hours-on-sunday-2": {
+        "title": "At the Hotel",
+        "text": "Everyone's tired, as it is already Sunday. As soon as you enter the hotel room, you fall asleep. You all have to checkout by 11:00 AM the next day.",
+        "theme": "hotel-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "four-hours-on-sunday-3"
+        }],
+        "time": ["Sunday", "December", "20th", "12:03", "AM"]
+    },
+    "four-hours-on-sunday-3": {
+        "title": "At the Hotel",
+        "text": "Rise and shine! It's time to finish off strong with just 4 hours left.",
+        "theme": "hotel-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "route-change-arises"
+        }],
+        "time": ["Sunday", "December", "20th", "11:23", "AM"]
+    },
+    "route-change-arises": {
+        "title": "On the Road",
+        "text": "Your GPS suddenly tells your family to get off the Interstate due to a traffic jam. You see no traffic, and as the analyzer of the family, it's up to you to choose what to do.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Listen to the GPS",
+            "nextState": "route-change-1"
+        }, {
+            "label": "Stay on the Interstate",
+            "nextState": ""
+        }],
+        "time": ["Sunday", "December", "20th", "1:14", "PM"]
+    },
+    "route-change-1": {
+        "title": "On the Road",
+        "text": "Your parents listen to the GPS and waste time. Do you suggest to get back on the Interstate?",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Yes",
+            "nextState": "no-route-change-2"
+        }, {
+            "label": "No",
+            "nextState": "route-change-2"
+        }],
+        "time": ["Sunday", "December", "20th", "1:23", "PM"]
+    },
+    "no-route-change-1": {
+        "title": "On the Road",
+        "text": "Your parents stick on the Interstate and didn't waste time. However, the GPS wants to get off the Interstate. Do you listen to the GPS now?",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Yes",
+            "nextState": "route-change-2"
+        }, {
+            "label": "No",
+            "nextState": "no-route-change-2"
+        }],
+        "time": ["Sunday", "December", "20th", "1:21", "PM"]
+    },
+    "route-change-2": {
+        "title": "On the Road",
+        "text": "You see a traffic jam happening on the Interstate, and are glad you chose correctly. Thanks to this, your family doesn't have to rush eating lunch.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Sunday", "December", "20th", "1:34", "PM"]
+    },
+    "no-route-change-2": {
+        "title": "On the Road",
+        "text": "Your family gets stuck in a traffic jam. Due to this, lunch must be rushed.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "route-change-2"
+        }],
+        "time": ["Sunday", "December", "20th", "1:34", "PM"]
+    },
+    "road-trip-done": {
+        "title": "At the Reunion",
+        "text": "Your family makes it! After almost two days on the road & many events, it's finally time to enjoy your winter break!",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Sunday", "December", "20th", "5:28", "PM"]
     }
 }

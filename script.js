@@ -1,6 +1,7 @@
 const titleElement = document.getElementById("scene-title");
 const textElement = document.getElementById("scene-text");
 const choicesElement = document.getElementById("scene-choices");
+const timeElement = document.getElementById("scene-time");
 let scene_data = {}
 let scene_state = "menu";
 let ingame_time = [];

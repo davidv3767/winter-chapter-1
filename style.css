@@ -38,6 +38,21 @@ body.mc-donalds-theme {
   color: #ffbc0d;
 }
 
+body.hot-chocolate-theme {
+  background-color: #3D2622;
+  color: #EEE6D8;
+}
+
+body.hotel-theme {
+  background-color: #1A1A1A;
+  color: #E9DFCC;
+}
+
+body.reunion-main-theme {
+  background-color: #F5E5D7;
+  color: #C66B4B;
+}
+
 a {
   text-decoration: none;
 }
