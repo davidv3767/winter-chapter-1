@@ -15,11 +15,11 @@
         "theme": "school-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "foreshadowing"
+            "nextState": "foreshadowing-1"
         }],
         "time": ["Friday", "December", "18th", "3:29", "PM"]
     },
-    "foreshadowing": {
+    "foreshadowing-1": {
         "title": "The Start of Winter Break",
         "text": "As you look back at the school, you wonder what will happen this winter break. School doesn't start until next year, and who knows what'll happen between now and then.",
         "theme": "school-theme",
@@ -207,7 +207,7 @@
             "nextState": "annoying-brother-response-1"
         }, {
             "label": "Ignore Him",
-            "nextState": "road-trip-7"
+            "nextState": "hot-chocolate-1"
         }, {
             "label": "Tell on Him",
             "nextState": "annoying-brother-response-3"
@@ -443,7 +443,7 @@
         "theme": "road-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "road-trip-done"
         }],
         "time": ["Sunday", "December", "20th", "1:34", "PM"]
     },
@@ -453,7 +453,7 @@
         "theme": "road-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "route-change-2"
+            "nextState": "road-trip-done"
         }],
         "time": ["Sunday", "December", "20th", "1:34", "PM"]
     },
@@ -463,8 +463,90 @@
         "theme": "reunion-main-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "first-night-at-reunion"
         }],
         "time": ["Sunday", "December", "20th", "5:28", "PM"]
+    },
+    "first-night-at-reunion": {
+        "title": "At the Reunion",
+        "text": "You go to bed, ready to enjoy this reunion!",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "foreshadowing-2"
+        }],
+        "time": ["Sunday", "December", "20th", "8:52", "PM"]
+    },
+    "foreshadowing-2": {
+        "title": "Middle of the Night",
+        "text": "You wake up in the middle of the night. When you open your eyes, you see the following message written on a paper: 'Danger is coming to Winter. I don't know how Steve the Terrible will attack, but only you can save Winter. Good luck, young one, as the hope of the Snowlord Dynasty depends on you.' You're confused, so you keep the paper somewhere safe and go back to bed.",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "response-to-paper"
+        }],
+        "time": ["Monday", "December", "21st", "2:57", "AM"]
+    },
+    "response-to-paper-1": {
+        "title": "The Mysterious Paper",
+        "text": "When you wake up, you remember the paper. What do you do about it?",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Ignore It",
+            "nextState": ""
+        }, {
+           "label": "Tell Someone",
+            "nextState": "response-to-paper-2" 
+        }, {
+            "label": "Figure It Out Yourself",
+            "nextState": "" 
+        }],
+        "time": ["Monday", "December", "21st", "8:21", "AM"]
+    },
+    "response-to-paper-2": {
+        "title": "The Mysterious Paper",
+        "text": "You have decided to tell someone about it, but who do you trust?",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Your Parents",
+            "nextState": "parents-response-to-paper"
+        }, {
+           "label": "Your Siblings",
+            "nextState": "siblings-response-to-paper" 
+        }, {
+           "label": "Your Grandparents",
+            "nextState": "" 
+        }],
+        "time": ["Monday", "December", "21st", "8:23", "AM"]
+    },
+    "parents-response-to-paper": {
+        "title": "The Mysterious Paper",
+        "text": "Your parents just shrug and tell it was probably a prank from a family member, likely Cousin Nick.",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Monday", "December", "21st", "8:26", "AM"]
+    },
+    "siblings-response-to-paper": {
+        "title": "The Mysterious Paper",
+        "text": "Your siblings laugh and say, 'You got tricked by Cousin Nick!'",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Monday", "December", "21st", "8:26", "AM"]
+    },
+    "grandparents-response-to-paper-1": {
+        "title": "The Mysterious Paper",
+        "text": "Your grandparents say, 'It's a long story... do you want to hear it?'",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Monday", "December", "21st", "8:26", "AM"]
     }
-}
+} 
