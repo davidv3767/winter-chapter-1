@@ -80,3 +80,11 @@ a {
   outline: 2px solid#0F331A;
   outline-offset: 4px;
 }
+
+#scene-time {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  font-size: 0.9rem;
+  text-align: right;
+}

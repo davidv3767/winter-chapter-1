@@ -39,6 +39,10 @@ async function renderScene() {
     textElement.textContent = current_scene_data["text"];
     document.body.className = current_scene_data["theme"];
     choicesElement.innerHTML = "";
+    if (current_scene_data["time"]) {
+        const [day, month, date,clock, ampm] = current_scene_data["time"];
+        timeElement.textContent = '${day}, ${month} ${date} - ${clock} ${ampm}';
+    }
     current_scene_data.choices.forEach(function(choice) {
         const button = document.createElement("button");
         button.className = "button";
