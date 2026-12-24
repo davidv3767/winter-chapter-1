@@ -9,6 +9,39 @@
         }],
         "time": ["Friday", "December", "18th", "3:00", "PM"]
     },
+    "time-travel-possibility": {
+        "title": "After Everything Occurs",
+        "text": "A random person comes along and informs you about the opportunity to time travel and explore alternate paths. Do you go ahead and start your winter break over?",
+        "theme": "school-theme",
+        "choices": [{
+            "label": "Yes",
+            "nextState": "time-travel-yes"
+        }, {
+            "label": "No",
+            "nextState": "time-travel-no"
+        }],
+        "time": ["Wednesday", "March", "31st", "3:32", "PM"]
+    },
+    "time-travel-yes": {
+        "title": "The End",
+        "text": "You decide to time travel and choose an alternate path. Be wise!",
+        "theme": "menu-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "end-of-school"
+        }],
+        "time": ["Wednesday", "March", "31st", "3:33", "PM"]
+    },
+    "time-travel-no": {
+        "title": "The End",
+        "text": "Life stays the way it is, and that is the end to this story.",
+        "theme": "menu-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "menu"
+        }],
+        "time": ["Wednesday", "March", "31st", "3:33", "PM"]
+    },
     "end-of-school": {
         "title": "The End of the Semester",
         "text": "The bell rings to end the semester. Your teacher says, 'Have a good break!' as you & your classmates leave the school.",
@@ -493,7 +526,7 @@
         "theme": "reunion-main-theme",
         "choices": [{
             "label": "Ignore It",
-            "nextState": ""
+            "nextState": "you-never-cared-to-learn-1"
         }, {
            "label": "Tell Someone",
             "nextState": "response-to-paper-2" 
@@ -502,6 +535,36 @@
             "nextState": "own-response-to-paper" 
         }],
         "time": ["Monday", "December", "21st", "8:21", "AM"]
+    },
+    "you-never-cared-to-learn-1": {
+        "title": "Ending: The Incurious Mind",
+        "text": "You never cared to learn about the Schneeflocke Dynasty, about Winter, about Steve the Terrible. The paper left your memory, and the rest of your break went on like normal.",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Monday", "December", "21st", "8:23", "AM"]
+    },
+    "you-never-cared-to-learn-2": {
+        "title": "Ending: The Incurious Mind",
+        "text": "When you return back, life goes on like normal. You learn about none of the secrets the curious you would've learned.",
+        "theme": "school-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Monday", "January", "4th", "8:31", "AM"]
+    },
+    "you-never-cared-to-learn-3": {
+        "title": "Ending: The Incurious Mind",
+        "text": "Winter disappeared (not the season, but the person). Snow never fell again in the world, all because of the incurious mind.",
+        "theme": "school-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "time-travel-possibility"
+        }],
+        "time": ["Monday", "January", "4th", "8:32", "AM"]
     },
     "response-to-paper-2": {
         "title": "The Mysterious Paper",
@@ -564,5 +627,25 @@
             "nextState": ""
         }],
         "time": ["Monday", "December", "21st", "8:41", "AM"]
+    },
+    "grandparents-response-to-paper-2": {
+        "title": "The Mysterious Paper",
+        "text": "'Long ago, there existed a dynasty, named the Schneeflocke Dynasty, in the middle of nowhere. A king named Steve XIII once ruled, and he wanted to exploit the land of Schneeflocke. Queen Winter I, ruling at the time, had to defend the land.'",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "grandparents-response-to-paper-3"
+        }],
+        "time": ["Monday", "December", "21st", "8:43", "AM"]
+    },
+    "grandparents-response-to-paper-3": {
+        "title": "The Mysterious Paper",
+        "text": "'Long ago, there existed a dynasty, named the Schneeflocke Dynasty, in the middle of nowhere. A king named Steve XIII once ruled, and he wanted to exploit the land of Schneeflocke. Queen Winter I, ruling at the time, had to defend the land.'",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "grandparents-response-to-paper-3"
+        }],
+        "time": ["Monday", "December", "21st", "8:43", "AM"]
     }
 } 
