@@ -374,7 +374,7 @@
     "eight-hours-on-sunday-1": {
         "title": "At the Hotel",
         "text": "Your family takes the next hotel they find. You all decide to check out by 8:00 AM the next day in order to get there by 6:00 PM with ample time for stops.",
-        "theme": "hotel-theme",
+        "theme": "hotel-theme", 
         "choices": [{
             "label": "Continue",
             "nextState": "eight-hours-on-sunday-2"
@@ -542,7 +542,7 @@
         "theme": "reunion-main-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "you-never-cared-to-learn-2"
         }],
         "time": ["Monday", "December", "21st", "8:23", "AM"]
     },
@@ -552,9 +552,9 @@
         "theme": "school-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "you-never-cared-to-learn-3"
         }],
-        "time": ["Monday", "January", "4th", "8:31", "AM"]
+        "time": ["Monday", "January", "4th", "8:43", "AM"]
     },
     "you-never-cared-to-learn-3": {
         "title": "Ending: The Incurious Mind",
@@ -624,13 +624,13 @@
             "nextState": "grandparents-response-to-paper-2"
         }, {
             "label": "No",
-            "nextState": ""
+            "nextState": "you-never-cared-to-learn-1"
         }],
         "time": ["Monday", "December", "21st", "8:41", "AM"]
     },
     "grandparents-response-to-paper-2": {
         "title": "The Mysterious Paper",
-        "text": "'Long ago, there existed a dynasty, named the Schneeflocke Dynasty, in the middle of nowhere. A king named Steve XIII once ruled, and he wanted to exploit the land of Schneeflocke. Queen Winter I, ruling at the time, had to defend the land.'",
+        "text": "'Long ago, there existed a dynasty, named the Schneeflocke Dynasty, in the middle of nowhere. A king named Steve I once ruled, and he wanted to own Schneeflocke's riches. Queen Winter I, ruling at the time, had to defend the land.'",
         "theme": "reunion-main-theme",
         "choices": [{
             "label": "Continue",
@@ -640,12 +640,35 @@
     },
     "grandparents-response-to-paper-3": {
         "title": "The Mysterious Paper",
-        "text": "'Long ago, there existed a dynasty, named the Schneeflocke Dynasty, in the middle of nowhere. A king named Steve XIII once ruled, and he wanted to exploit the land of Schneeflocke. Queen Winter I, ruling at the time, had to defend the land.'",
+        "text": "'Queen Winter used neowinter battle tactics in order to scare Steve's army away. Since then, the Steves have sought revenge. It was once predicted that Steve XIII would be Steve the Terrible, and be a threat to the winter dynasty.'",
         "theme": "reunion-main-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "grandparents-response-to-paper-3"
+            "nextState": "grandparents-response-to-paper-4"
         }],
-        "time": ["Monday", "December", "21st", "8:43", "AM"]
+        "time": ["Monday", "December", "21st", "8:47", "AM"]
+    },
+    "grandparents-response-to-paper-4": {
+        "title": "The Mysterious Paper",
+        "text": "'But in the end it's all a story, and that probably won't ever be useful. Who knows if it's true or not?'",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "grandparents-response-to-paper-5"
+        }],
+        "time": ["Monday", "December", "21st", "8:48", "AM"]
+    },
+    "grandparents-response-to-paper-5": {
+        "title": "The Mysterious Paper",
+        "text": "You thank your grandparents for the story. You have a good idea of what the paper might be about, but you conclude that oyu'll wait for another sign to decide the paper's legitimacy.",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Monday", "December", "21st", "8:50", "AM"]
+    },
+    "snowball-fight-1": {
+
     }
 } 
