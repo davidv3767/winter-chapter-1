@@ -53,6 +53,11 @@ body.reunion-main-theme {
   color: #C66B4B;
 }
 
+body.snowball-fight-theme {
+  background-color: #E3E9E8;
+  color: #000563;
+}
+
 a {
   text-decoration: none;
 }

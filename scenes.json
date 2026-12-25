@@ -564,7 +564,7 @@
             "label": "Continue",
             "nextState": "time-travel-possibility"
         }],
-        "time": ["Monday", "January", "4th", "8:32", "AM"]
+        "time": ["Monday", "January", "4th", "9:13", "AM"]
     },
     "response-to-paper-2": {
         "title": "The Mysterious Paper",
@@ -664,11 +664,113 @@
         "theme": "reunion-main-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "snowball-fight-planning-1"
         }],
         "time": ["Monday", "December", "21st", "8:50", "AM"]
     },
-    "snowball-fight-1": {
-
+    "snowball-fight-planning-1": {
+        "title": "The Snowball Fight",
+        "text": "After breakfast, the group decides to start a snowball fight with a game of Capture the Flag. Do you join?",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Yes",
+            "nextState": "snowball-fight-planning-2a"
+        }, {
+            "label": "No",
+            "nextState": "snowball-fight-planning-2b"
+        }],
+        "time": ["Monday", "December", "21st", "10:50", "AM"]
+    },
+    "snowball-fight-planning-2a": {
+        "title": "The Snowball Fight",
+        "text": "You volunteer to be a captain, due to your awesome performance in previous years, with Liz, a girl about your age that you don't know, as the other captain.",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Monday", "December", "21st", "10:52", "AM"]
+    },
+    "snowball-fight-planning-2b": {
+        "title": "The Snowball Fight",
+        "text": "The group pressures you into not only joining, but becoming a captain due to your previous performance. After you get into the spirit, you learn you are going against Liz, a girl about your age you don't know.",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "snowball-fight-team-formation-1"
+        }],
+        "time": ["Monday", "December", "21st", "10:52", "AM"]
+    },
+    "snowball-fight-team-formation-1": {
+        "title": "The Snowball Fight",
+        "text": "Liz says that you can choose one of each (starting from the left), and Liz will take the other. Who do you choose, your older sister (who's great at throwing) or your younger brother (who's tactical)?",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Older Sister",
+            "nextState": "snowball-fight-team-formation-2"
+        }, {
+            "label": "Younger Brother",
+            "nextState": "snowball-fight-team-formation-2"
+        }],
+        "time": ["Monday", "December", "21st", "10:53", "AM"]
+    },
+    "snowball-fight-team-formation-2": {
+        "title": "The Snowball Fight",
+        "text": "Who do you choose, your cousin (who's great at making snowballs) or your uncle (who's experienced)?",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Cousin",
+            "nextState": "snowball-fight-team-formation-3"
+        }, {
+            "label": "Uncle",
+            "nextState": "snowball-fight-team-formation-3"
+        }],
+        "time": ["Monday", "December", "21st", "10:54", "AM"]
+    },
+    "snowball-fight-team-formation-3": {
+        "title": "The Snowball Fight",
+        "text": "Who do you choose, your mom (who's a fast runner) or your dad (who's the camoflauge master)?",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Mom",
+            "nextState": "snowball-fight-team-formation-4"
+        }, {
+            "label": "Dad",
+            "nextState": "snowball-fight-team-formation-4"
+        }],
+        "time": ["Monday", "December", "21st", "10:55", "AM"]
+    },
+    "snowball-fight-team-formation-4": {
+        "title": "The Snowball Fight",
+        "text": "Who do you choose, your older cousin (who's a great catcher) or your younger cousin (who's great at hiding)?",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Older Cousin",
+            "nextState": ""
+        }, {
+            "label": "Younger Cousin",
+            "nextState": ""
+        }],
+        "time": ["Monday", "December", "21st", "10:56", "AM"]
+    },
+    "snowball-fight-start": {
+        "title": "The Snowball Fight",
+        "text": "You all decide to play in the yard. After building a fort to house each team's flag right before 11:30 AM, you all begin the yearly snowball fight.",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Monday", "December", "21st", "11:29", "AM"]
+    },
+    "snowball-fight-predicament": {
+        "title": "The Snowball Fight",
+        "text": "You all decide to play in the yard. After building a fort to house each team's flag right before 11:30 AM, you all begin the yearly snowball fight.",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Monday", "December", "21st", "11:29", "AM"]
     }
 } 
