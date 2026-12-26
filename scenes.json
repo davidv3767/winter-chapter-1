@@ -233,7 +233,7 @@
     },
     "annoying-brother-problem": {
         "title": "On the Road",
-        "text": "Your little brother is annoying you (a lot). Earlier your parents noted that if anyone acts up, the whole family will skip on going the country's best hot choclate shop. What do you do?",
+        "text": "Your little brother is annoying you (a lot). Earlier your parents noted that if anyone acts up, the whole family will skip on going the country's best hot chocolate shop. What do you do?",
         "theme": "road-theme",
         "choices": [{
             "label": "Ask Him to Politely Stop",
@@ -281,7 +281,7 @@
     },
     "annoying-brother-response-3": {
         "title": "On the Road",
-        "text": "You notify your parents about your little brother's behavior. Your parents then explain to your little brother that being annyoing is rude. Your little brother understands and says, 'I'm sorry' to you.",
+        "text": "You notify your parents about your little brother's behavior. Your parents then explain to your little brother that being annoying is rude. Your little brother understands and says, 'I'm sorry' to you.",
         "theme": "road-theme",
         "choices": [{
             "label": "Be Satisfied",
@@ -413,7 +413,7 @@
     },
     "four-hours-on-sunday-2": {
         "title": "At the Hotel",
-        "text": "Everyone's tired, as it is already Sunday. As soon as you enter the hotel room, you fall asleep. You all have to checkout by 11:00 AM the next day.",
+        "text": "Everyone's tired, as it is already Sunday. As soon as you enter the hotel room, you fall asleep. You all have to check out by 11:00 AM the next day.",
         "theme": "hotel-theme",
         "choices": [{
             "label": "Continue",
@@ -584,7 +584,7 @@
     },
     "own-response-to-paper": {
         "title": "The Mysterious Paper",
-        "text": "You figure out there is two people, Winter & Steve. There's also a dynasty that meanas Snowflake in German. You decide you need to talk to another person.",
+        "text": "You figure out there are two people, Winter & Steve. There's also a dynasty that meanas Snowflake in German. You decide you need to talk to another person.",
         "theme": "reunion-main-theme",
         "choices": [{
             "label": "Continue",
@@ -640,7 +640,7 @@
     },
     "grandparents-response-to-paper-3": {
         "title": "The Mysterious Paper",
-        "text": "'Queen Winter used neowinter battle tactics in order to scare Steve's army away. Since then, the Steves have sought revenge. It was once predicted that Steve XIII would be Steve the Terrible, and be a threat to the winter dynasty.'",
+        "text": "'Queen Winter used neo-winter battle tactics in order to scare Steve's army away. Since then, the Steves have sought revenge. It was once predicted that Steve XIII would be Steve the Terrible, and be a threat to the winter dynasty.'",
         "theme": "reunion-main-theme",
         "choices": [{
             "label": "Continue",
@@ -687,7 +687,7 @@
         "theme": "snowball-fight-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "snowball-fight-team-formation-1"
         }],
         "time": ["Monday", "December", "21st", "10:52", "AM"]
     },
@@ -729,7 +729,7 @@
     },
     "snowball-fight-team-formation-3": {
         "title": "The Snowball Fight",
-        "text": "Who do you choose, your mom (who's a fast runner) or your dad (who's the camoflauge master)?",
+        "text": "Who do you choose, your mom (who's a fast runner) or your dad (who's the camouflage master)?",
         "theme": "snowball-fight-theme",
         "choices": [{
             "label": "Mom",
@@ -746,10 +746,10 @@
         "theme": "snowball-fight-theme",
         "choices": [{
             "label": "Older Cousin",
-            "nextState": ""
+            "nextState": "snowball-fight-start"
         }, {
             "label": "Younger Cousin",
-            "nextState": ""
+            "nextState": "snowball-fight-start"
         }],
         "time": ["Monday", "December", "21st", "10:56", "AM"]
     },
@@ -759,18 +759,121 @@
         "theme": "snowball-fight-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "snowball-fight-predicament-1"
         }],
         "time": ["Monday", "December", "21st", "11:29", "AM"]
     },
-    "snowball-fight-predicament": {
+    "snowball-fight-predicament-1": {
         "title": "The Snowball Fight",
-        "text": "You all decide to play in the yard. After building a fort to house each team's flag right before 11:30 AM, you all begin the yearly snowball fight.",
+        "text": "Liz and the red team have used a very high level of strategy in order to eliminate the rest of your team. Every one of your members is down (& needs a revive) but you. What will you do?",
         "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Surrender & Accept Defeat",
+            "nextState": "you-gave-up-1"
+        }, {
+            "label": "Stall for a Plan",
+            "nextState": "snowball-fight-predicament-2"
+        }],
+        "time": ["Monday", "December", "21st", "12:01", "PM"]
+    },
+    "you-gave-up-1": {
+        "title": "Ending: Lack of Perseverance",
+        "text": "Liz and the red team won the snowball fight, ruining your undefeated record.",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "you-gave-up-2"
+        }],
+        "time": ["Monday", "December", "21st", "12:03", "PM"]
+    },
+    "you-gave-up-2": {
+        "title": "Ending: Lack of Perseverance",
+        "text": "Everything goes on like normal, except for the fact you wonder what would've happened if you persevered.",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "you-gave-up-3"
+        }],
+        "time": ["Monday", "December", "21st", "1:02", "PM"]
+    },
+    "you-gave-up-3": {
+        "title": "Ending: Lack of Perseverance",
+        "text": "On Christmas Eve, in an envelope, holds the truth of what would've happened if you just kept going. But the opportunity was wasted... ",
+        "theme": "reunion-main-theme",
+        "choices": [{ 
+            "label": "Continue",
+            "nextState": "time-travel-possibility"
+        }],
+        "time": ["Thursday", "December", "24th", "12:03", "PM"]
+    },
+    "snowball-fight-predicament-2": {
+        "title": "The Snowball Fight",
+        "text": "You stall by running, while you try to find a plan. Then, you see your only hope.",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "snowball-fight-predicament-3"
+        }],
+        "time": ["Monday", "December", "21st", "12:06", "PM"]
+    },
+    "snowball-fight-predicament-3": {
+        "title": "The Snowball Fight",
+        "text": "You race for the unguarded flag. Before the ones tailing you figure out your plan, you have the flag and are running towards your fort.",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "snowball-fight-predicament-4"
+        }],
+        "time": ["Monday", "December", "21st", "12:08", "PM"]
+    },
+    "snowball-fight-predicament-4": {
+        "title": "The Snowball Fight",
+        "text": "In an absolute turn of events, your team wins, all because of you.",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "overhearing-1"
+        }],
+        "time": ["Monday", "December", "21st", "12:10", "PM"]
+    },
+    "overhearing-1": {
+        "title": "Eavesdropping",
+        "text": "After lunch, you overhear a conversation about you. As you heard the word Schneeflocke, you decide to listen in.",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "overhearing-2"
+        }],
+        "time": ["Monday", "December", "21st", "1:12", "PM"]
+    },
+    "overhearing-2": {
+        "title": "Eavesdropping",
+        "text": "'He's a Schneeflocke,' said a voice. 'So you're saying he could stop Steve and protect the dynasty,' said another. 'Exactly,' said the first voice.",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "overhearing-3"
+        }],
+        "time": ["Monday", "December", "21st", "1:13", "PM"]
+    },
+    "overhearing-3": {
+        "title": "Eavesdropping",
+        "text": "The second voice said, 'And why would he believe you, someone he's never met before today?' The first voice replied, 'Don't worry about it, he'll believe me.'",
+        "theme": "reunion-main-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "overhearing-4"
+        }],
+        "time": ["Monday", "December", "21st", "1:15", "PM"]
+    },
+    "overhearing-4": {
+        "title": "Eavesdropping",
+        "text": "You hide as two people leave the room. You recognize one as your grandma, and you figure out that the other, thanks to your grandma's clue, is Liz.",
+        "theme": "reunion-main-theme",
         "choices": [{
             "label": "Continue",
             "nextState": ""
         }],
-        "time": ["Monday", "December", "21st", "11:29", "AM"]
+        "time": ["Monday", "December", "21st", "1:16", "PM"]
     }
 } 
